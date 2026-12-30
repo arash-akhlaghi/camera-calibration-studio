@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#0f172a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <clipPath id="lensClip">
+      <circle cx="128" cy="134" r="54"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded squircle app badge -->
+  <rect x="14" y="14" width="228" height="228" rx="50" fill="url(#bg)" stroke="#334155" stroke-width="4"/>
+
+  <!-- Subtle viewfinder corner brackets -->
+  <g stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.85">
+    <path d="M46 76 V54 H68"/>
+    <path d="M188 54 H210 V76"/>
+    <path d="M46 190 V212 H68"/>
+    <path d="M188 212 H210 V190"/>
+  </g>
+
+  <!-- Camera body silhouette -->
+  <rect x="46" y="76" width="164" height="116" rx="22" fill="#1b2434" stroke="#475569" stroke-width="4"/>
+  <!-- Top prism bump -->
+  <path d="M92 76 L104 58 H152 L164 76 Z" fill="#1b2434" stroke="#475569" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Status LED -->
+  <circle cx="186" cy="96" r="6" fill="#22c55e"/>
+
+  <!-- Outer calibration lens ring -->
+  <circle cx="128" cy="134" r="62" fill="#0f172a" stroke="url(#ring)" stroke-width="8"/>
+
+  <!-- Inner glass & checkerboard calibration target motif -->
+  <circle cx="128" cy="134" r="54" fill="url(#glass)"/>
+  <g clip-path="url(#lensClip)" opacity="0.78">
+    <rect x="86" y="92" width="21" height="21" fill="#e2e8f0"/>
+    <rect x="128" y="92" width="21" height="21" fill="#e2e8f0"/>
+    <rect x="107" y="113" width="21" height="21" fill="#e2e8f0"/>
+    <rect x="149" y="113" width="21" height="21" fill="#e2e8f0"/>
+    <rect x="86" y="134" width="21" height="21" fill="#e2e8f0"/>
+    <rect x="128" y="134" width="21" height="21" fill="#e2e8f0"/>
+    <rect x="107" y="155" width="21" height="21" fill="#e2e8f0"/>
+    <rect x="149" y="155" width="21" height="21" fill="#e2e8f0"/>
+  </g>
+
+  <!-- Subtle dark vignette ring & crosshair -->
+  <circle cx="128" cy="134" r="54" fill="none" stroke="#0f172a" stroke-width="5" opacity="0.7"/>
+  <g stroke="#38bdf8" stroke-width="3" stroke-linecap="round">
+    <line x1="128" y1="108" x2="128" y2="122"/>
+    <line x1="128" y1="146" x2="128" y2="160"/>
+    <line x1="102" y1="134" x2="116" y2="134"/>
+    <line x1="140" y1="134" x2="154" y2="134"/>
+  </g>
+  <circle cx="128" cy="134" r="4.5" fill="#22c55e"/>
+
+  <!-- Specular highlight -->
+  <ellipse cx="106" cy="108" rx="12" ry="6" transform="rotate(-32 106 108)" fill="#ffffff" opacity="0.28"/>
+</svg>

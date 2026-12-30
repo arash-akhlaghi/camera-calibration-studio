@@ -1,0 +1,7 @@
+# Core Python dependencies (installed via apt on Ubuntu 24.04 / 22.04 with ROS 2 Jazzy)
+# Install PySide6 optionally if you prefer PySide6 over system PyQt5:
+#   PySide6>=6.5
+PyQt5>=5.15
+numpy>=1.24,<2.0
+PyYAML>=6.0
+opencv-contrib-python>=4.6  # Only needed in a venv; on ROS 2 Jazzy use system python3-opencv!
